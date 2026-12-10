@@ -6,19 +6,21 @@
      height ="50%"   /> <p>"Drawn by the artist, Adnan"</p>
 
 <p>As you can see here, Johann is really handsome, as really nice long hair with no dandruff, has really a really clean nose, along side a beautiful mouth with lips and teeth. Any hate against the artist or drawing will result in a 16958.54 Kenyan Shillings price, or a 560,884.30 Ugandan shillings.</p>
-<button onclick="earnMoney(10000)">donate 10000 bobux to artist</button>
-<button onclick="earnMoney(1)">donate 1 bobuk to Johann the <b>aura</b> king </button>
+<button onclick="earnMoney(10000)">Donate 10000 bobux to artist</button>
 
-<h2> Money donated: £ <span id="Money donated">0</span> </h2> 
+<button onclick="earnMoney(1)">Donate 1 bobux to Johann the <b>aura</b> king</button>
+
+<h2>Money donated: <span id="money">0</span></h2>
+
 <script>
+    let money = 0;
 
-        let money = 0;
+    function earnMoney(amount) {
+        money = money + amount;
 
-        function earnMoney(amount) {
-            money = money + amount;
+        document.getElementById("money").innerHTML = money;
+    }
+</script>
 
-            document.getElementById("money").innerHTML = money;
-        }
-
-    </script>
+</body>
 </html>
