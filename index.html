@@ -1,3 +1,4 @@
+<html>
 <h1>Johann <b>glaze</b> Site</h1>
 <p>Johann is a 50 year old man with a long grey beard. He is very handsome and very aurafull. He has 2 wives, 5 sisters and 2 brothers, also 29.8 kids (1 is in the working). He works at a british school factory business in Moldova since 1958.</p>
 <img src ="https://raw.githubusercontent.com/Secret-Shh/Project-1/main/Untitled.png"
@@ -7,3 +8,18 @@
 <p>As you can see here, Johann is really handsome, as really nice long hair with no dandruff, has really a really clean nose, along side a beautiful mouth with lips and teeth. Any hate against the artist or drawing will result in a 16958.54 Kenyan Shillings price, or a 560,884.30 Ugandan shillings.</p>
 <button onclick="earnMoney(10000)">donate 10000 bobux to artist</button>
 <button onclick="earnMoney(1)">donate 1 bobuk to Johann the <b>aura</b> king </button>
+
+<h2> Money donated: £<span id="Money donated">0</span></h2>
+</html>    
+<script>
+
+        let money = 0;
+
+        function earnMoney(amount) {
+            money = money + amount;
+
+            document.getElementById("money").innerHTML = money;
+        }
+
+    </script>
+   
